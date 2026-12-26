@@ -9,8 +9,7 @@
     "version": "0.9",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/xuanerwa/zhenxun_github_sub",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_github_sub"
+    "github_url": "https://github.com/xuanerwa/zhenxun_github_sub"
   },
   {
     "name": "Minecraft查服",
@@ -22,8 +21,7 @@
     "version": "v3.1",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_mccheck",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_mccheck"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_mccheck"
   },
   {
     "name": "明日方舟干员收集",
@@ -35,8 +33,7 @@
     "version": "0.4",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/sophisticate9008/zhenxun_plugin_arknights_collect_operator",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_arknights_collect_operator"
+    "github_url": "https://github.com/sophisticate9008/zhenxun_plugin_arknights_collect_operator"
   },
   {
     "name": "海滨乱斗",
@@ -48,8 +45,7 @@
     "version": "0.3",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/sophisticate9008/zhenxun_plugin_honkai_shore_fight",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_honkai_shore_fight"
+    "github_url": "https://github.com/sophisticate9008/zhenxun_plugin_honkai_shore_fight"
   },
   {
     "name": "游戏立绘抽卡",
@@ -61,8 +57,7 @@
     "version": "07851d",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/PackageInstaller/zhenxun_plugin_draw_painting/tree/master",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_draw_painting"
+    "github_url": "https://github.com/PackageInstaller/zhenxun_plugin_draw_painting/tree/master"
   },
   {
     "name": "AI全家桶",
@@ -74,8 +69,7 @@
     "version": "4.3",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_zhipu_toolkit",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_zhipu_toolkit"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_zhipu_toolkit"
   },
   {
     "name": "牛牛大作战",
@@ -87,8 +81,7 @@
     "version": "1.2.rc3",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_niuniu",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_niuniu"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_niuniu"
   },
   {
     "name": "真寻农场",
@@ -100,8 +93,7 @@
     "version": "2.0.6",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/Shu-Ying/zhenxun_plugin_farm",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_farm"
+    "github_url": "https://github.com/Shu-Ying/zhenxun_plugin_farm"
   },
   {
     "name": "群聊总结",
@@ -113,8 +105,7 @@
     "version": "3.1.0",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/webjoin111/zhenxun_plugin_summary_group",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_summary_group"
+    "github_url": "https://github.com/webjoin111/zhenxun_plugin_summary_group"
   },
   {
     "name": "doro大冒险",
@@ -126,8 +117,7 @@
     "version": "1.5.7",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/ATTomatoo/dorodoro",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/dorodoro"
+    "github_url": "https://github.com/ATTomatoo/dorodoro"
   },
   {
     "name": "群聊语录",
@@ -139,8 +129,7 @@
     "version": "v1.1.6",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/webjoin111/zhenxun_plugin_quote",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_quote"
+    "github_url": "https://github.com/webjoin111/zhenxun_plugin_quote"
   },
   {
     "name": "来杯咖啡",
@@ -152,8 +141,7 @@
     "version": "3faa91",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/s12mmm3/zhenxun_plugin_coffee",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_coffee"
+    "github_url": "https://github.com/s12mmm3/zhenxun_plugin_coffee"
   },
   {
     "name": "上不上",
@@ -165,8 +153,7 @@
     "version": "1.8",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_fuckornot",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_fuckornot"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_fuckornot"
   },
   {
     "name": "Nonebot插件商店",
@@ -178,8 +165,7 @@
     "version": "2.0",
     "plugin_type": "SUPERUSER",
     "is_dir": true,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_nb_store",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_nb_store"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_nb_store"
   },
   {
     "name": "多模态AI助手",
@@ -191,8 +177,7 @@
     "version": "1.0.5",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/webjoin111/zhenxun-plugin-multimodal-ai",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun-plugin-multimodal-ai"
+    "github_url": "https://github.com/webjoin111/zhenxun-plugin-multimodal-ai"
   },
   {
     "name": "拍他",
@@ -204,8 +189,7 @@
     "version": "1.0",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/iAJue/zhenxun_plugin_pai",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_pai"
+    "github_url": "https://github.com/iAJue/zhenxun_plugin_pai"
   },
   {
     "name": "禁言小助手",
@@ -217,8 +201,7 @@
     "version": "1.1",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/iAJue/zhenxun_plugin_lottery",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_lottery"
+    "github_url": "https://github.com/iAJue/zhenxun_plugin_lottery"
   },
   {
     "name": "24点",
@@ -230,8 +213,7 @@
     "version": "0.2",
     "plugin_type": "NORMAL",
     "is_dir": false,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_twenty_four",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_twenty_four"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_twenty_four"
   },
   {
     "name": "AI创作",
@@ -243,8 +225,7 @@
     "version": "1.2.7",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/webjoin111/zhenxun-plugin-ai_creation",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun-plugin-ai_creation"
+    "github_url": "https://github.com/webjoin111/zhenxun-plugin-ai_creation"
   },
   {
     "name": "21点",
@@ -256,8 +237,7 @@
     "version": "3.0",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/Evan8440/zhenxun_plugin_casino_21",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_casino_21"
+    "github_url": "https://github.com/Evan8440/zhenxun_plugin_casino_21"
   },
   {
     "name": "21点青春版",
@@ -269,8 +249,7 @@
     "version": "2.0",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_21_points_youth",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_21_points_youth"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_21_points_youth"
   },
   {
     "name": "加群申请处理插件",
@@ -282,8 +261,7 @@
     "version": "0.5.0",
     "plugin_type": "ADMIN",
     "is_dir": true,
-    "github_url": "https://github.com/BingZi-233/zhenxun_plugin_group_request_handler",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_group_request_handler"
+    "github_url": "https://github.com/BingZi-233/zhenxun_plugin_group_request_handler"
   },
   {
     "name": "链接白名单",
@@ -295,8 +273,7 @@
     "version": "0.1",
     "plugin_type": "ADMIN",
     "is_dir": true,
-    "github_url": "https://github.com/BingZi-233/zhenxun_plugin_link_police",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_link_police"
+    "github_url": "https://github.com/BingZi-233/zhenxun_plugin_link_police"
   },
   {
     "name": "祈福签",
@@ -308,8 +285,7 @@
     "version": "0.2",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/YingLing3/zhenxun_plugin_skyblessings",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_skyblessings"
+    "github_url": "https://github.com/YingLing3/zhenxun_plugin_skyblessings"
   },
   {
     "name": "三角洲查询",
@@ -321,8 +297,7 @@
     "version": "0.3",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/ThelevenFD/zhenxun_plugin_DFMInfo",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_DFMInfo"
+    "github_url": "https://github.com/ThelevenFD/zhenxun_plugin_DFMInfo"
   },
   {
     "name": "ChatInter",
@@ -334,8 +309,7 @@
     "version": "aadba4",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/meng-luo/zhenxun_plugin_chatinter",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_chatinter"
+    "github_url": "https://github.com/meng-luo/zhenxun_plugin_chatinter"
   },
   {
     "name": "火影忍者手游攻略",
@@ -347,8 +321,7 @@
     "version": "0.3",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/Riordon666/naruto",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/naruto"
+    "github_url": "https://github.com/Riordon666/naruto"
   },
   {
     "name": "洛克王国世界孵蛋查询",
@@ -360,8 +333,7 @@
     "version": "1.0",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/OatmeaILL/zhenxun_roco_egg_query",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_roco_egg_query"
+    "github_url": "https://github.com/OatmeaILL/zhenxun_roco_egg_query"
   },
   {
     "name": "天气查询",
@@ -373,8 +345,7 @@
     "version": "0.7.0",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/aikun-China/nonebot_plugin_weather",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/nonebot_plugin_weather"
+    "github_url": "https://github.com/aikun-China/nonebot_plugin_weather"
   },
   {
     "name": "进群验证",
@@ -386,8 +357,7 @@
     "version": "1.2",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/Hychan2333/zhenxun_join_verify",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_join_verify"
+    "github_url": "https://github.com/Hychan2333/zhenxun_join_verify"
   },
   {
     "name": "链接分享解析 Lite 版",
@@ -399,8 +369,7 @@
     "version": "1.4.3rc4",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/sokoko-org/nonebot-plugin-parser-lite",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/nonebot-plugin-parser-lite"
+    "github_url": "https://github.com/sokoko-org/nonebot-plugin-parser-lite"
   },
   {
     "name": "订阅姬",
@@ -412,8 +381,7 @@
     "version": "accf22",
     "plugin_type": "ADMIN",
     "is_dir": true,
-    "github_url": "https://github.com/xuanerwa/zhenxun_rsssub/tree/master",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_rsssub"
+    "github_url": "https://github.com/xuanerwa/zhenxun_rsssub/tree/master"
   },
   {
     "name": "通用聊天AI",
@@ -425,8 +393,7 @@
     "version": "2.1",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/molanp/zhenxun_plugin_chat_toolkit",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_chat_toolkit"
+    "github_url": "https://github.com/molanp/zhenxun_plugin_chat_toolkit"
   },
   {
     "name": "leekchat",
@@ -438,8 +405,7 @@
     "version": "e090fd",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/Jerryplusy/zhenxun_plugin_leekchat",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_leekchat"
+    "github_url": "https://github.com/Jerryplusy/zhenxun_plugin_leekchat"
   },
   {
     "name": "原神角色面板",
@@ -451,8 +417,7 @@
     "version": "4.3.23",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/CRAZYShimakaze/zhenxun_plugin_genshin_role_info",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_genshin_role_info"
+    "github_url": "https://github.com/CRAZYShimakaze/zhenxun_plugin_genshin_role_info"
   },
   {
     "name": "星铁角色面板",
@@ -464,8 +429,7 @@
     "version": "1.3.21",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/CRAZYShimakaze/zhenxun_plugin_starrail_role_info",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_starrail_role_info"
+    "github_url": "https://github.com/CRAZYShimakaze/zhenxun_plugin_starrail_role_info"
   },
   {
     "name": "绝区零角色面板",
@@ -477,8 +441,7 @@
     "version": "0.2.16",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/CRAZYShimakaze/zhenxun_plugin_zenlesszonezero_role_info",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_plugin_zenlesszonezero_role_info"
+    "github_url": "https://github.com/CRAZYShimakaze/zhenxun_plugin_zenlesszonezero_role_info"
   },
   {
     "name": "娶群友",
@@ -490,8 +453,7 @@
     "version": "0.2.0",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/ATTomatoo/zhenxun_groupmate_waifu/tree/main",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun_groupmate_waifu"
+    "github_url": "https://github.com/ATTomatoo/zhenxun_groupmate_waifu/tree/main"
   },
   {
     "name": "米游社小助手",
@@ -503,7 +465,6 @@
     "version": "v2.10.6",
     "plugin_type": "NORMAL",
     "is_dir": true,
-    "github_url": "https://github.com/Shu-Ying/zhenxun-plugin-mystool",
-    "ali_url": "https://codeup.aliyun.com/67a361cf556e6cdab537117a/zhenxun_plugins/zhenxun-plugin-mystool"
+    "github_url": "https://github.com/Shu-Ying/zhenxun-plugin-mystool"
   }
 ]
