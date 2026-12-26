@@ -20,7 +20,7 @@ env:
   ALIYUN_ORG_ID: "69624f9a58acb3fac7aed520"
   ALIYUN_NAMESPACE_ID: "2084823"
   ALIYUN_NAMESPACE_PATH: zhenxun_plugins
-  ALIYUN_INDEX_PATH: zhenxun-org/zhenxun_bot_plugins_index
+  ALIYUN_INDEX_PATH: ATTomatoo/zhenxun_bot_plugins_index
 
 
 jobs:
