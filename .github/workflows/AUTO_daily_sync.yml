@@ -17,10 +17,11 @@ permissions:
 
 env:
   TARGET_BRANCH: index
-  ALIYUN_ORG_ID: "67a361cf556e6cdab537117a"
-  ALIYUN_NAMESPACE_ID: "1638483"
+  ALIYUN_ORG_ID: "69624f9a58acb3fac7aed520"
+  ALIYUN_NAMESPACE_ID: "2084823"
   ALIYUN_NAMESPACE_PATH: zhenxun_plugins
   ALIYUN_INDEX_PATH: zhenxun-org/zhenxun_bot_plugins_index
+
 
 jobs:
   update-plugins:
